@@ -1,0 +1,839 @@
+@font-face {
+  font-family: Leaguegothic Variablefont Wdth;
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Leaguegothic Variablefont Wdth;
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Leaguegothic Variablefont Wdth;
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Leaguegothic Variablefont Wdth;
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Leaguegothic Variablefont Wdth;
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Leaguegothic Variablefont Wdth;
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Leaguegothic Variablefont Wdth;
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Leaguegothic Variablefont Wdth;
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Leaguegothic Variablefont Wdth;
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Outfit Variablefont Wght;
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Outfit Variablefont Wght;
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Outfit Variablefont Wght;
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Outfit Variablefont Wght;
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Outfit Variablefont Wght;
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Outfit Variablefont Wght;
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Outfit Variablefont Wght;
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Outfit Variablefont Wght;
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Outfit Variablefont Wght;
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-primary: "Outfit Variablefont Wght", sans-serif;
+  --color-black: black;
+  --line-height--0-8\<deleted\|variable-beda6579-144f-b291-a5ef-e1ec9688c704\>: .8em;
+  --h3--line-height: .8em;
+  --p--line-height: 1.25em;
+  --color-white: white;
+  --h1--font-size: 10rem;
+  --h1--line-height: .8em;
+  --h1--font-weight: var(--font-weight--700);
+  --font-weight--300: 0px;
+  --font-weight--700: 0px;
+  --h2--font-size: 10rem;
+  --h2--line-height: .8em;
+  --h2--font-weight: var(--font-weight--700);
+  --h3--font-size: 3rem;
+  --h3--font-wieght: var(--font-weight--700);
+  --p--font-size: 1.5rem;
+  --p--font-weight: var(--font-weight--300);
+  --p--font-size-large: 3rem;
+  --p--font-size-small: 1rem;
+}
+
+.w-layout-grid {
+  grid-row-gap: 16px;
+  grid-column-gap: 16px;
+  grid-template-rows: auto auto;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-columns: 1fr;
+  display: grid;
+}
+
+.w-form-formrecaptcha {
+  margin-bottom: 8px;
+}
+
+body {
+  font-family: var(--font-primary);
+  color: var(--color-black);
+}
+
+h1 {
+  font-family: var(--font-primary);
+  line-height: var(--line-height--0-8\<deleted\|variable-beda6579-144f-b291-a5ef-e1ec9688c704\>);
+  text-transform: uppercase;
+  font-weight: var(--h1--font-weight);
+  font-size: var(--h1--font-size);
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+h2 {
+  font-family: var(--font-primary);
+  line-height: var(--line-height--0-8\<deleted\|variable-beda6579-144f-b291-a5ef-e1ec9688c704\>);
+  text-transform: uppercase;
+  font-size: var(--h2--font-size);
+  font-weight: var(--font-weight--700);
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+h3 {
+  font-family: var(--font-primary);
+  line-height: var(--h3--line-height);
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: var(--h3--font-size);
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+p {
+  line-height: var(--p--line-height);
+  font-weight: var(--p--font-weight);
+  font-size: var(--p--font-size);
+  margin-bottom: 0;
+}
+
+.section {
+  padding: 9rem 3rem;
+  position: relative;
+}
+
+.container {
+  max-width: 69.625rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.container.is-wide {
+  max-width: 84rem;
+}
+
+.hero.section {
+  justify-content: center;
+  align-items: center;
+  min-height: 100svh;
+  display: flex;
+}
+
+.grid-10col {
+  grid-column-gap: 2rem;
+  grid-row-gap: 2rem;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+.hero__scroll {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  overflow: hidden;
+}
+
+.hero__description {
+  line-height: var(--p--line-height);
+  font-size: var(--p--font-size-large);
+}
+
+.star.section {
+  min-height: 200vh;
+}
+
+.star.container.is-wide {
+  position: sticky;
+  top: 0;
+}
+
+.box-rounded {
+  border-radius: 3rem;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 40rem;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 30px 2px #00000012;
+}
+
+.box-rounded.porject-wrapper {
+  color: var(--color-white);
+  justify-content: flex-start;
+  align-items: flex-end;
+  padding: 3rem;
+}
+
+.star__animation-box.box-rounded {
+  background-image: linear-gradient(#0075ff, #00b2ff);
+  overflow: hidden;
+}
+
+.about__content {
+  grid-column-gap: 8rem;
+  grid-row-gap: 8rem;
+  flex-flow: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+}
+
+.mb2 {
+  margin-bottom: 2rem;
+}
+
+.button {
+  background-color: var(--color-black);
+  text-transform: uppercase;
+  font-weight: var(--font-weight--700);
+  border-radius: 100px;
+  padding: 1rem 2rem;
+  transition-property: background-color;
+  transition-duration: .3s;
+  transition-timing-function: ease-out;
+}
+
+.button:hover {
+  background-color: #f16528;
+}
+
+.button.button--white {
+  background-color: var(--color-white);
+  color: var(--color-black);
+  transition: color .3s ease-out, background-color .3s ease-out;
+}
+
+.button.button--white:hover {
+  color: var(--color-white);
+  background-color: #f16528;
+}
+
+.about__apps-grid {
+  grid-column-gap: 4.5rem;
+  grid-row-gap: 4.5rem;
+  grid-template-rows: auto auto auto;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.about__title {
+  position: relative;
+}
+
+.projects__project-wrapper {
+  grid-column-gap: 3rem;
+  grid-row-gap: 3rem;
+  flex-flow: column;
+  display: flex;
+}
+
+.projects__wrapper {
+  grid-column-gap: 8rem;
+  grid-row-gap: 8rem;
+  flex-flow: column;
+  display: flex;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0%;
+}
+
+.projects__project-details__apps-used {
+  grid-column-gap: 1rem;
+  grid-row-gap: 1rem;
+  display: flex;
+}
+
+.projects__project-details {
+  grid-column-gap: 3rem;
+  grid-row-gap: 3rem;
+  flex-flow: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 100%;
+  display: flex;
+  position: relative;
+}
+
+.projects__apps-and-link {
+  grid-column-gap: 3rem;
+  grid-row-gap: 3rem;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  display: flex;
+}
+
+.projects__project-title {
+  mix-blend-mode: difference;
+}
+
+.projects__app-icon {
+  width: 2rem;
+  height: 2rem;
+}
+
+.projects__project-title-wrapper {
+  grid-column-gap: 1rem;
+  grid-row-gap: 1rem;
+  flex-flow: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  display: flex;
+}
+
+.projects_project-description {
+  mix-blend-mode: difference;
+  line-height: 1em;
+}
+
+.video-overlay {
+  background-color: #0000000d;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0%;
+}
+
+.projects__apps-icon-wrapper {
+  background-color: var(--color-white);
+  border-radius: 10px;
+  padding: .5rem;
+}
+
+.project__wrapper.box-rounded {
+  color: var(--color-white);
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 3rem;
+}
+
+.star__animation-wrapper {
+  flex-flow: column;
+  justify-content: center;
+  align-items: stretch;
+  min-height: 100vh;
+  display: flex;
+  position: sticky;
+  top: 0;
+}
+
+.about__grid {
+  grid-column-gap: 2rem;
+  grid-row-gap: 2rem;
+  grid-template-rows: auto auto;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+}
+
+.about__star-wrapper {
+  margin-left: 3rem;
+}
+
+.page-title__content-wrapper {
+  grid-column-gap: 2rem;
+  grid-row-gap: 2rem;
+  flex-flow: column;
+  display: flex;
+}
+
+.page__content-wrapper {
+  grid-column-gap: 4rem;
+  grid-row-gap: 4rem;
+  flex-flow: column;
+  display: flex;
+}
+
+.navbar {
+  z-index: 999;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 2rem;
+  padding-left: 3rem;
+  padding-right: 3rem;
+  display: flex;
+  position: absolute;
+  inset: 0% 0% auto;
+}
+
+.navbar__logo {
+  width: 4rem;
+  height: auto;
+}
+
+.form__field {
+  color: var(--color-black);
+  font-size: var(--p--line-height);
+  border: 1px #000;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 1.5rem;
+  padding: .5rem 0;
+}
+
+.form__field.form__field--text-area {
+  min-height: 6rem;
+}
+
+.form {
+  max-width: 50rem;
+}
+
+.footer.section {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.footer__copyright {
+  font-size: var(--p--font-size-small);
+}
+
+.form__captcha {
+  margin-bottom: 1.5rem;
+}
+
+@media screen and (max-width: 991px) {
+  .hero.section {
+    min-height: 100vh;
+  }
+
+  .grid-10col {
+    grid-template-rows: auto auto;
+    grid-template-columns: 1fr;
+  }
+
+  .box-rounded {
+    height: 36rem;
+  }
+
+  .button {
+    margin-left: auto;
+  }
+
+  .projects__project-details__apps-used {
+    margin-left: 0;
+  }
+
+  .projects__project-details {
+    grid-column-gap: 1.5rem;
+    grid-row-gap: 1.5rem;
+    flex-flow: column;
+    justify-content: space-between;
+    align-items: stretch;
+  }
+
+  .hero__scroll-arrow {
+    max-width: 2rem;
+  }
+
+  .projects__apps-and-link {
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .about__grid {
+    grid-template-rows: auto auto;
+    grid-template-columns: 1fr;
+  }
+
+  .about__star-wrapper {
+    margin-left: 0;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .section {
+    padding: 4.5rem 1.5rem;
+  }
+
+  .hero.section {
+    min-height: 0;
+  }
+
+  .box-rounded {
+    height: 30rem;
+  }
+
+  .about__content, .projects__wrapper {
+    grid-column-gap: 4rem;
+    grid-row-gap: 4rem;
+  }
+
+  .project__wrapper.box-rounded {
+    padding: 1.5rem;
+  }
+
+  .navbar {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .hero.section {
+    min-height: 100vh;
+  }
+
+  .box-rounded {
+    border-radius: 1.5rem;
+    height: 16rem;
+  }
+
+  .box-rounded.porject-wrapper {
+    height: 32rem;
+    padding: 1.5rem;
+  }
+
+  .button {
+    margin-left: 0;
+  }
+
+  .about__apps-grid {
+    grid-column-gap: 2rem;
+    grid-row-gap: 2rem;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .projects__project-wrapper {
+    grid-column-gap: 2rem;
+    grid-row-gap: 2rem;
+  }
+
+  .projects__project-details__apps-used {
+    grid-column-gap: 1rem;
+    grid-row-gap: 1rem;
+  }
+
+  .projects__project-details {
+    grid-column-gap: 2rem;
+    grid-row-gap: 2rem;
+  }
+
+  .projects__apps-and-link {
+    grid-column-gap: 1rem;
+    grid-row-gap: 1rem;
+    flex-flow: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .projects__app-icon {
+    max-width: 2rem;
+  }
+
+  .projects__project-title-wrapper {
+    grid-column-gap: .5rem;
+    grid-row-gap: .5rem;
+    flex-flow: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .project__wrapper.box-rounded {
+    min-height: 60vh;
+  }
+}
+
+#w-node-_880f87fa-529b-4441-7afd-2fcdeb31d223-620c4745 {
+  grid-area: span 1 / span 10 / span 1 / span 10;
+}
+
+#w-node-_1ec0b11b-1ec1-74fb-7d77-0cbc22fc9ea4-620c4745 {
+  grid-area: span 1 / span 7 / span 1 / span 7;
+}
+
+#w-node-_65d0b0b3-cbe0-b522-6b2a-e013cc05d12f-620c4745 {
+  grid-area: span 1 / span 3 / span 1 / span 3;
+}
+
+#w-node-a051bfa2-f4b3-e98b-59aa-199c8092c30b-620c4745 {
+  grid-area: 1 / 6 / 2 / 11;
+}
+
+#w-node-_9b5ccec1-5d21-d601-e470-74ba02bd415f-620c4745 {
+  grid-area: 1 / 1 / 2 / 11;
+  align-self: end;
+}
+
+#w-node-d1f47518-dba8-f1b3-c1c0-0f4c335c5bc3-620c4745, #w-node-_90b0f275-77f1-96fd-fb9f-953bc3768912-620c4745 {
+  grid-area: 2 / 4 / 3 / 11;
+}
+
+@media screen and (max-width: 991px) {
+  #w-node-_880f87fa-529b-4441-7afd-2fcdeb31d223-620c4745 {
+    grid-column: span 1 / span 1;
+  }
+
+  #w-node-_1ec0b11b-1ec1-74fb-7d77-0cbc22fc9ea4-620c4745 {
+    grid-area: span 1 / span 1 / span 1 / span 1;
+  }
+
+  #w-node-_65d0b0b3-cbe0-b522-6b2a-e013cc05d12f-620c4745 {
+    grid-column: span 1 / span 1;
+    justify-self: start;
+  }
+
+  #w-node-a051bfa2-f4b3-e98b-59aa-199c8092c30b-620c4745 {
+    grid-column: 1 / 2;
+  }
+
+  #w-node-_9b5ccec1-5d21-d601-e470-74ba02bd415f-620c4745 {
+    grid-area: 2 / 1 / 3 / 2;
+  }
+
+  #w-node-d1f47518-dba8-f1b3-c1c0-0f4c335c5bc3-620c4745 {
+    grid-area: 3 / 1 / 4 / 2;
+  }
+}
+
+
+@font-face {
+  font-family: 'Leaguegothic Variablefont Wdth';
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Leaguegothic Variablefont Wdth';
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Leaguegothic Variablefont Wdth';
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Leaguegothic Variablefont Wdth';
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Leaguegothic Variablefont Wdth';
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Leaguegothic Variablefont Wdth';
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Leaguegothic Variablefont Wdth';
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Leaguegothic Variablefont Wdth';
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Leaguegothic Variablefont Wdth';
+  src: url('../fonts/LeagueGothic-Regular-VariableFont_wdth.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Outfit Variablefont Wght';
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Outfit Variablefont Wght';
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Outfit Variablefont Wght';
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Outfit Variablefont Wght';
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Outfit Variablefont Wght';
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Outfit Variablefont Wght';
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Outfit Variablefont Wght';
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Outfit Variablefont Wght';
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Outfit Variablefont Wght';
+  src: url('../fonts/Outfit-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
